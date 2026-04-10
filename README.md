@@ -13,3 +13,5 @@ AI(ChatGPT / Copilot)를 활용하여 GitHub 사용을 연습하는 개인 실�
 ## ▶ 실행 방법
 ```bash
 python todo.py
+
+이건 연습용 공책에서 쓴 글이에요.
